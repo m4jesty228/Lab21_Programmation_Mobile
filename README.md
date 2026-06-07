@@ -1,4 +1,4 @@
-# Lab — Sensors : Exploitation des capteurs embarqués Android (Java)
+# Lab 21 — Sensors : Exploitation des capteurs embarqués Android (Java)
 
 **Auteur :** DOSSAH Yao Landry  
 **Filière :** Génie CyberDefense et Systèmes de Télécommunications Embarquées (GCDSTE)  
